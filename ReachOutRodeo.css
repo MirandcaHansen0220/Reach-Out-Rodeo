@@ -1,0 +1,252 @@
+/* styles.css */ 
+
+ 
+
+/* Headings */ 
+
+h1 { 
+
+  font-size: 3rem; 
+
+  text-align: center; 
+
+  margin: 30px 0 10px; 
+
+  letter-spacing: 2px; 
+
+  color: #fff9e8; 
+
+  text-transform: uppercase; 
+
+  letter-spacing: 3px; 
+
+  border-bottom: 3px light #fff9e8; 
+
+  display: inline-block; 
+
+  padding-bottom: 5px; 
+
+} 
+
+ 
+
+h2 { 
+
+  text-align: center; 
+
+  font-size: 1.8rem; 
+
+  letter-spacing: 2px; 
+
+  color: #49270e;  
+
+  margin-bottom: 20px; 
+
+  font-style: italic; 
+
+} 
+
+ 
+
+/* Paragraphs */ 
+
+p { 
+
+  max-width: 750px; 
+
+  margin: 15px auto; 
+
+  letter-spacing: 2px; 
+
+  font-size: 1.15rem; 
+
+  padding: 0 15px; 
+
+  color: #fff9e8; /* ensure paragraphs keep the text color */ 
+
+} 
+
+ 
+
+/* Links */ 
+
+a { 
+
+  color: #49270e; /* match headings */ 
+
+  font-weight: bold; 
+
+  text-decoration: none; 
+
+  border-bottom: 2px solid #49270e; 
+
+  padding: 2px 4px; 
+
+  transition: all 0.2s ease-in-out; 
+
+} 
+
+ 
+
+a:hover { 
+
+  background-color: #f1bb44; 
+
+  color: #fff9e8; 
+
+} 
+
+ 
+
+/* Images */ 
+
+img { 
+
+  display: block; 
+
+  margin: 25px auto; 
+
+  border: 5px solid #f1bb44; 
+
+  border-radius: 6px; 
+
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3); 
+
+} 
+
+ 
+
+/* Optional divider */ 
+
+hr { 
+
+  border: none; 
+
+  height: 3px; 
+
+  background: repeating-linear-gradient( 
+
+    to right, 
+
+    #49270e, 
+
+    #49270e 10px, 
+
+    transparent 10px, 
+
+    transparent 20px 
+
+  ); 
+
+  margin: 30px auto; 
+
+  width: 80%; 
+
+} 
+
+ 
+
+h1, h2 { 
+
+  font-family: "Copperplate Gothic light" 
+
+} 
+
+ 
+
+body { 
+
+  margin: 0; 
+
+  padding: 0; 
+
+  letter-spacing: 2px; 
+
+  background-color: #f1bb44; 
+
+  color: #49270e;  
+
+  line-height: 1.7; 
+
+ 
+
+  text-align: center; 
+
+} 
+
+@media (max-width: 600px) {
+  p {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+}
+
+.button-container {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.champion-btn {
+  display: inline-block;
+  background-color: #49270e;      
+  color: #fff9e8;                 
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  padding: 12px 28px;
+  border: 2px solid #fff9e8;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.champion-btn:hover {
+  background-color: #fff9e8;
+  color: #49270e;
+  border-color: #49270e;
+  transform: scale(1.05);
+}
+
+header {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;            
+  background-color: #274058; 
+  color: #fff9e8; 
+  padding: 20px 40px;
+  border-bottom: 3px solid #f1bb44; 
+}
+
+header h1 {
+  font-size: 2rem;
+  color: #fff9e8; 
+  font-family: "Copperplate Gothic Light", serif;
+  letter-spacing: 3px;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+
+nav ul {
+  list-style: none;      
+  display: flex;         
+  gap: 25px;             
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #fff9e8; 
+  text-decoration: none;
+  font-weight: bold;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+  padding: 5px 8px;
+}
+
+nav a:hover {
+  color: #274058; 
+  background-color: #f1bb44; 
+  border-bottom: 2px solid #274058; 
+  border-radius: 4px;
+}
